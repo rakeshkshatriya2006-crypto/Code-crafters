@@ -26,7 +26,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 MODEL_NAME = "google/electra-small-discriminator"
 
 # Must match the actual uploaded filename
-MODEL_PATH = os.path.join(BASE_DIR, "Electra_nlp_health.pth")
+MODEL_PATH = os.path.join(BASE_DIR, "Electra_nlp_health(1).pth")
 CLASSES_PATH = os.path.join(BASE_DIR, "classes.txt")
 
 MAX_LEN = 64
