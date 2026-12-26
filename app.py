@@ -53,7 +53,7 @@ def load_model():
     state = torch.load(
         MODEL_PATH,
         map_location=device,
-        weights_only=True
+        weights_only=False
     )
 
     clf_head.load_state_dict(state)
